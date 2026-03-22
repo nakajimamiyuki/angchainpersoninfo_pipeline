@@ -1,0 +1,7 @@
+langchain
+langchain-community
+pymysql
+sqlalchemy
+apscheduler
+requests
+python-dotenv
